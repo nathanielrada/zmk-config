@@ -37,7 +37,7 @@
             #binding-cells = <2>;
             retro-tap;
             tapping-term-ms = <150>;
-            flavor = "balanced";
+            flavor = "hold-preferred";
         };
 
         hold_tap_non_retro: hold_tap_non_retro {
@@ -254,7 +254,7 @@
 
         mouse {
             bindings = <
-&trans  &trans  &trans  &trans  &trans  &trans  &mmv (MOVE_LEFT | MOVE_UP)  &trans  &trans  &mmv (MOVE_RIGHT | MOVE_UP)  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &mmv MOVE_LEFT  &mmv MOVE_DOWN  &mmv MOVE_UP  &mmv MOVE_RIGHT  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &mmv (MOVE_LEFT | MOVE_DOWN) &trans  &trans  &mmv (MOVE_RIGHT | MOVE_DOWN)  &trans  &trans  &trans  &trans  &trans  &mkp LCLK  &mkp MCLK  &mkp RCLK
+&trans  &trans  &trans  &trans  &trans  &trans  &mmv  &trans  &trans  &mmv  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &mmv MOVE_LEFT  &mmv MOVE_DOWN  &mmv MOVE_UP  &mmv MOVE_RIGHT  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &mmv  &trans  &trans  &mmv  &trans  &trans  &trans  &trans  &trans  &mkp LCLK  &mkp MCLK  &mkp RCLK
             >;
         };
 
