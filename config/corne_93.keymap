@@ -35,7 +35,6 @@
             bindings = <&kp>, <&kp>;
 
             #binding-cells = <2>;
-            retro-tap;
             tapping-term-ms = <150>;
             flavor = "hold-preferred";
         };
